@@ -1,6 +1,6 @@
 Image models available: models/gemini-3.1-flash-image, models/gemini-2.5-flash-image, models/gemini-3.1-flash-image-preview, models/gemini-3.1-flash-lite-image
-guide-bathroom-aids: OK with models/gemini-3.1-flash-image
-pin-bathroom-aids: OK with models/gemini-3.1-flash-image
-pin-night-safety: OK with models/gemini-3.1-flash-image
-pin-kitchen-hands: OK with models/gemini-3.1-flash-image
-pin-walking-stick: OK with models/gemini-3.1-flash-image
+guide-keeping-warm-winter: OK with models/gemini-3.1-flash-image
+pin-keeping-warm: OK with models/gemini-3.1-flash-image
+pin-winter-money-help: OK with models/gemini-3.1-flash-image
+pin-gift-ideas: OK with models/gemini-3.1-flash-image
+pin-winter-falls: OK with models/gemini-3.1-flash-image
