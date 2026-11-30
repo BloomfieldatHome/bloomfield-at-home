@@ -42,3 +42,12 @@ sections:
   items:
   - amz-key-safe
   image: shop-staying-safe
+- title: Keeping warm in winter
+  guide: keeping-warm-in-winter
+  items:
+  - amz-room-thermometer
+  - amz-heated-throw
+  - amz-draught-excluder
+  - amz-co-alarm
+  - amz-grippy-slippers
+  image: guide-keeping-warm-winter

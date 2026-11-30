@@ -222,3 +222,33 @@
   blurb: Phones with large buttons, loud ringers and photo speed-dial keys for family numbers.
   programme: Amazon
   amazon_search: big button phone photo memory
+- id: amz-room-thermometer
+  name: Room thermometers
+  category: staying-safe-at-home
+  blurb: A simple digital or dial thermometer to check the living room and bedroom are reaching about 18°C. Choose a large, clear display that is easy to read from the chair.
+  programme: Amazon
+  amazon_search: large display room thermometer
+- id: amz-heated-throw
+  name: Heated throws
+  category: staying-safe-at-home
+  blurb: An electric throw to use over the knees or shoulders in a chair. Check for an automatic switch-off, a UKCA or CE mark and easy-to-read controls. Ask the GP or OT first if someone has reduced feeling in their legs or feet.
+  programme: Amazon
+  amazon_search: heated throw auto shut off
+- id: amz-draught-excluder
+  name: Draught excluders
+  category: staying-safe-at-home
+  blurb: Fabric or foam strips for the bottom of doors, plus brush strips for letterboxes. Measure the door width first, and make sure nothing becomes a trip hazard.
+  programme: Amazon
+  amazon_search: door draught excluder
+- id: amz-co-alarm
+  name: Carbon monoxide alarms
+  category: staying-safe-at-home
+  blurb: A battery alarm that sounds if carbon monoxide builds up. Look for EN 50291 on the box, a long-life sealed battery and a loud alarm. It does not replace a smoke alarm or a yearly boiler check.
+  programme: Amazon
+  amazon_search: carbon monoxide alarm EN 50291
+- id: amz-grippy-slippers
+  name: Slippers with backs and grippy soles
+  category: staying-safe-at-home
+  blurb: Closed-back slippers with a firm, non-slip sole and an adjustable fastening are safer than backless mules. Check the size carefully and replace them when the sole wears smooth.
+  programme: Amazon
+  amazon_search: closed back slippers non slip sole elderly
