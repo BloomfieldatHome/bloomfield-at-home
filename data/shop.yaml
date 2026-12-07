@@ -51,3 +51,12 @@ sections:
   - amz-co-alarm
   - amz-grippy-slippers
   image: guide-keeping-warm-winter
+- title: Memory and routine
+  guide: memory-problems-at-home
+  items:
+  - amz-day-clock
+  - amz-key-finder
+  - amz-flood-stop-plug
+  - amz-door-chime
+  - amz-big-button-remote
+  image: guide-memory-at-home
