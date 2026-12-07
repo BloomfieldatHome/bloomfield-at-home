@@ -252,3 +252,27 @@
   blurb: Closed-back slippers with a firm, non-slip sole and an adjustable fastening are safer than backless mules. Check the size carefully and replace them when the sole wears smooth.
   programme: Amazon
   amazon_search: closed back slippers non slip sole elderly
+- id: amz-key-finder
+  name: Key finders
+  category: everyday-aids-and-wellbeing
+  blurb: Small tags that clip onto keys or a purse and beep when you press a button on a remote or phone. Check whether it needs a smartphone, and how easy the batteries are to change.
+  programme: Amazon
+  amazon_search: key finder with remote
+- id: amz-flood-stop-plug
+  name: Anti-flood bath plugs
+  category: everyday-aids-and-wellbeing
+  blurb: A bath plug that lets water drain away once it reaches a set depth, so a bath left running does not overflow. Check it fits the plughole size.
+  programme: Amazon
+  amazon_search: anti flood bath plug
+- id: amz-door-chime
+  name: Door chimes and door sensors
+  category: everyday-aids-and-wellbeing
+  blurb: A wireless sensor on the front door that sounds a chime elsewhere in the house when the door opens. Check the range covers the rooms you need and that the volume adjusts.
+  programme: Amazon
+  amazon_search: wireless door chime sensor
+- id: amz-big-button-remote
+  name: Big-button TV remotes
+  category: everyday-aids-and-wellbeing
+  blurb: Simple remotes with a few large buttons for on and off, channels and volume. Check it works with the make of TV, and whether it needs setting up first.
+  programme: Amazon
+  amazon_search: big button tv remote
