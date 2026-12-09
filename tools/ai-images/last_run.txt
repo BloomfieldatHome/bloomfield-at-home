@@ -1,3 +1,2 @@
-Image models available: models/gemini-3.1-flash-image, models/gemini-2.5-flash-image, models/gemini-3.1-flash-image-preview, models/gemini-3.1-flash-lite-image
-pin-bathroom-choose-v2: OK with models/gemini-3.1-flash-image
-pin-memory-at-home-v2: OK with models/gemini-3.1-flash-image
+Image models available: models/gemini-nano-banana-3, models/gemini-nano-banana-2.1, models/nano-banana-pro-preview, models/gemini-3.1-flash-image, models/gemini-2.5-flash-image, models/gemini-3.1-flash-image-preview, models/gemini-3.1-flash-lite-image
+nb3-test-cosy-home: OK with models/gemini-nano-banana-3
