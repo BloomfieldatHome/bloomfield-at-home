@@ -18,13 +18,16 @@ def call(url, data=None):
 
 def pick_model():
     models = call(f"{BASE}/models?pageSize=200").get("models", [])
-    names = [m["name"] for m in models if "generateContent" in m.get("supportedGenerationMethods", [])
-             and "image" in m["name"] and "flash" in m["name"]]
-    names.sort(key=lambda n: ("preview" in n, "lite" in n, n), reverse=False)
-    # prefer the newest non-preview flash image model
-    names.sort(key=lambda n: [int(x) if x.isdigit() else 0 for x in n.replace("-", ".").split(".")], reverse=True)
-    names.sort(key=lambda n: ("lite" in n, "preview" in n))  # full flash model first, lite as fallback
-    return names
+    usable = [m["name"] for m in models if "generateContent" in m.get("supportedGenerationMethods", [])]
+    def ver(n):
+        return [int(x) if x.isdigit() else 0 for x in n.replace("-", ".").split(".")]
+    # 1st choice: Nano Banana models (e.g. gemini-nano-banana-3), newest first, non-preview first
+    banana = sorted([n for n in usable if "nano-banana" in n], key=ver, reverse=True)
+    banana.sort(key=lambda n: "preview" in n)
+    # fallback: the older flash image models, newest full model first
+    flash = sorted([n for n in usable if "image" in n and "flash" in n], key=ver, reverse=True)
+    flash.sort(key=lambda n: ("lite" in n, "preview" in n))
+    return banana + [n for n in flash if n not in banana]
 
 def main():
     log = []
@@ -41,7 +44,9 @@ def main():
         if target.exists():
             continue
         done = False
-        for model in candidates:
+        wanted = r.get("model")
+        order = ([f"models/{wanted}"] if wanted else []) + [m for m in candidates if m != f"models/{wanted}"]
+        for model in order:
             body = {"contents": [{"parts": [{"text": r["prompt"]}]}],
                     "generationConfig": {"responseModalities": ["IMAGE"],
                                          "imageConfig": {"aspectRatio": r.get("aspect", "2:3")}}}
