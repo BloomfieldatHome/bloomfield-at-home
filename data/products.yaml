@@ -276,3 +276,45 @@
   blurb: Simple remotes with a few large buttons for on and off, channels and volume. Check it works with the make of TV, and whether it needs setting up first.
   programme: Amazon
   amazon_search: big button tv remote
+- id: amz-tv-listener
+  name: TV listeners and wireless TV headphones
+  category: everyday-aids-and-wellbeing
+  blurb: Headphones or a small neckloop receiver that send the TV sound straight to the listener, with their own volume control, so others in the room can keep the TV at a normal level. Check which socket the TV has (optical or headphone) and whether the listener wears hearing aids with a T setting.
+  programme: Amazon
+  amazon_search: wireless tv headphones for hard of hearing
+- id: amz-amplified-phone
+  name: Amplified phones
+  category: everyday-aids-and-wellbeing
+  blurb: Home phones with extra-loud earpiece volume, a loud ringer and often a flashing light when a call comes in. Check the maximum volume, whether it is hearing aid compatible, and that the buttons are easy to read.
+  programme: Amazon
+  amazon_search: amplified telephone hard of hearing
+- id: amz-flashing-doorbell
+  name: Flashing and loud doorbells
+  category: everyday-aids-and-wellbeing
+  blurb: Wireless doorbells with a bright flashing light and a loud chime, so a visitor is not missed. Some have extra plug-in receivers for other rooms. Check the range and that the volume and light can be adjusted.
+  programme: Amazon
+  amazon_search: wireless doorbell flashing light loud
+- id: amz-magnifier
+  name: Lighted magnifiers
+  category: everyday-aids-and-wellbeing
+  blurb: Hand-held or stand magnifiers with a built-in light, for reading post, labels and menus. Check the magnification (higher is not always better, as the area you can see gets smaller) and ask the optician or low vision service which strength suits.
+  programme: Amazon
+  amazon_search: illuminated magnifying glass for reading
+- id: amz-talking-clock
+  name: Talking clocks and watches
+  category: everyday-aids-and-wellbeing
+  blurb: Clocks and watches that say the time out loud at the press of a button. Check the voice is clear and the volume adjusts, and whether it can also announce the date.
+  programme: Amazon
+  amazon_search: talking clock large button
+- id: amz-bump-dots
+  name: Tactile bump-on dots
+  category: everyday-aids-and-wellbeing
+  blurb: Small raised stick-on dots to mark settings you use often, such as 180 degrees on the oven dial, the start button on the washing machine or the 5 on a phone keypad. Check the colours contrast with the appliance.
+  programme: Amazon
+  amazon_search: tactile bump dots
+- id: amz-reading-lamp
+  name: Bright adjustable reading lamps
+  category: everyday-aids-and-wellbeing
+  blurb: A lamp with an adjustable arm that puts strong, even light right where it is needed for reading or hobbies. Check the brightness adjusts, the head stays cool, and the base is stable.
+  programme: Amazon
+  amazon_search: led reading lamp adjustable arm

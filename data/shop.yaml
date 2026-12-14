@@ -60,3 +60,14 @@ sections:
   - amz-door-chime
   - amz-big-button-remote
   image: guide-memory-at-home
+- title: Hearing and sight
+  guide: hearing-and-sight-loss-at-home
+  items:
+  - amz-tv-listener
+  - amz-amplified-phone
+  - amz-flashing-doorbell
+  - amz-magnifier
+  - amz-reading-lamp
+  - amz-bump-dots
+  - amz-talking-clock
+  image: guide-hearing-sight

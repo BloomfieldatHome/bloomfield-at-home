@@ -253,3 +253,49 @@
   made: '2026-12-07'
   used_in:
   - pin:toilet-seat-or-frame (draft, weekly-2026-12-07)
+- id: guide-hearing-sight
+  file: images/guide-hearing-sight.webp
+  source: tools/ai-images/out/guide-hearing-sight.png
+  width: 1200
+  height: 800
+  alt: Illustration of a living room corner with an armchair, a bright reading lamp, glasses and a magnifier on some letters, and wireless headphones on the chair
+  made: '2026-12-14'
+  used_in:
+  - guide:hearing-and-sight-loss-at-home
+  - shop:hearing-and-sight
+- id: pin-tv-listener
+  file: ''
+  source: tools/ai-images/out/pin-tv-listener.png
+  width: 1248
+  height: 832
+  alt: Illustration of a living room with an armchair facing a television and wireless headphones on the chair arm
+  made: '2026-12-14'
+  used_in:
+  - pin:tv-too-loud (draft, weekly-2026-12-14)
+- id: pin-sight-aids
+  file: ''
+  source: tools/ai-images/out/pin-sight-aids.png
+  width: 1248
+  height: 832
+  alt: Illustration of a kitchen worktop with an under-cupboard light, a dark mug beside a light jug, and a magnifier on an envelope
+  made: '2026-12-14'
+  used_in:
+  - pin:sight-loss-aids (draft, weekly-2026-12-14)
+- id: pin-walking-aids
+  file: ''
+  source: tools/ai-images/out/pin-walking-aids.png
+  width: 1248
+  height: 832
+  alt: Illustration of a hallway with a walking stick, a walking frame and a four-wheeled rollator side by side
+  made: '2026-12-14'
+  used_in:
+  - pin:stick-frame-rollator (draft, weekly-2026-12-14)
+- id: pin-bath-board
+  file: ''
+  source: tools/ai-images/out/pin-bath-board.png
+  width: 1248
+  height: 832
+  alt: Illustration of a bathroom with a board across the bath, a grab rail, a non-slip mat and a stool
+  made: '2026-12-14'
+  used_in:
+  - pin:getting-in-the-bath (draft, weekly-2026-12-14)
