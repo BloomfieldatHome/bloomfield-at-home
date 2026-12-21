@@ -1,6 +1,6 @@
 Image models available: models/gemini-nano-banana-3, models/gemini-nano-banana-2.1, models/nano-banana-pro-preview, models/gemini-3.1-flash-image, models/gemini-2.5-flash-image, models/gemini-3.1-flash-image-preview, models/gemini-3.1-flash-lite-image
-guide-hearing-sight: OK with models/gemini-nano-banana-3
-pin-tv-listener: OK with models/gemini-nano-banana-3
-pin-sight-aids: OK with models/gemini-nano-banana-3
-pin-walking-aids: OK with models/gemini-nano-banana-3
-pin-bath-board: OK with models/gemini-nano-banana-3
+guide-home-from-hospital: OK with models/gemini-nano-banana-3
+pin-home-from-hospital: OK with models/gemini-nano-banana-3
+pin-recovery-aids: OK with models/gemini-nano-banana-3
+pin-key-safe: OK with models/gemini-nano-banana-3
+pin-safe-slippers: OK with models/gemini-nano-banana-3
