@@ -1,6 +1,3 @@
 Image models available: models/gemini-nano-banana-3, models/gemini-nano-banana-2.1, models/nano-banana-pro-preview, models/gemini-3.1-flash-image, models/gemini-2.5-flash-image, models/gemini-3.1-flash-image-preview, models/gemini-3.1-flash-lite-image
-guide-home-from-hospital: OK with models/gemini-nano-banana-3
-pin-home-from-hospital: OK with models/gemini-nano-banana-3
-pin-recovery-aids: OK with models/gemini-nano-banana-3
-pin-key-safe: OK with models/gemini-nano-banana-3
-pin-safe-slippers: OK with models/gemini-nano-banana-3
+pin-safe-slippers-2: OK with models/gemini-nano-banana-3
+pin-recovery-aids-2: OK with models/gemini-nano-banana-3
