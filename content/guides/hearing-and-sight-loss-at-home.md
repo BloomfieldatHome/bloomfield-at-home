@@ -51,6 +51,6 @@ Attendance Allowance, which is not means-tested, can also be claimed by people o
 
 - **RNIB Helpline:** 0303 123 9999.
 - **RNID information line:** 0808 808 0123 (8.30am to 5pm, Monday to Friday), text 07360 268 988, or via Relay UK on 18001 0808 808 0123.
-- **Age UK Advice Line:** 0800 055 6112.
+- **Age UK Advice Line:** 0800 678 1602 (8am to 7pm, every day).
 
 If someone notices a **sudden change in their sight**, such as sudden loss of vision, flashes or a shadow, or **sudden hearing loss**, do not wait for a routine appointment: contact NHS 111 or the GP straight away, or 999 in an emergency.
