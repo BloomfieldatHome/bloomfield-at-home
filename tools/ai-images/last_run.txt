@@ -1,3 +1,6 @@
 Image models available: models/gemini-nano-banana-3, models/gemini-nano-banana-2.1, models/nano-banana-pro-preview, models/gemini-3.1-flash-image, models/gemini-2.5-flash-image, models/gemini-3.1-flash-image-preview, models/gemini-3.1-flash-lite-image
-pin-safe-slippers-2: OK with models/gemini-nano-banana-3
-pin-recovery-aids-2: OK with models/gemini-nano-banana-3
+guide-getting-in-out-of-bed: OK with models/gemini-nano-banana-3
+pin-bed-aids: OK with models/gemini-nano-banana-3
+pin-bed-rails-check: OK with models/gemini-nano-banana-3
+pin-weak-hands: OK with models/gemini-nano-banana-3
+pin-night-route: OK with models/gemini-nano-banana-3
