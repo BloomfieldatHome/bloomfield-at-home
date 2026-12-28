@@ -299,3 +299,48 @@
   made: '2026-12-14'
   used_in:
   - pin:getting-in-the-bath (published 2026-12-14)
+- id: guide-home-from-hospital
+  file: images/guide-home-from-hospital.webp
+  source: tools/ai-images/out/guide-home-from-hospital.png
+  width: 1200
+  height: 800
+  alt: Illustration of a tidy bedroom ready for someone coming home, with a made bed, a packed bag and a glowing bedside lamp
+  made: '2026-12-21'
+  used_in:
+  - guide:coming-home-from-hospital
+- id: pin-home-from-hospital
+  file: ''
+  source: tools/ai-images/out/pin-home-from-hospital.png
+  width: 1248
+  height: 832
+  alt: Illustration of a front door opening onto a warm hallway with a packed bag and coat on a chair
+  made: '2026-12-21'
+  used_in:
+  - pin:home-from-hospital (draft 2026-12-21)
+- id: pin-recovery-aids-2
+  file: ''
+  source: tools/ai-images/out/pin-recovery-aids-2.png
+  width: 1248
+  height: 832
+  alt: Illustration of a bedroom with an over-bed table holding tea and a book, an armchair and a stool
+  made: '2026-12-21'
+  used_in:
+  - pin:recovery-aids (draft 2026-12-21)
+- id: pin-safe-slippers-2
+  file: ''
+  source: tools/ai-images/out/pin-safe-slippers-2.png
+  width: 1248
+  height: 832
+  alt: Illustration of closed-back slipper boots with grippy soles beside a bed, with a plug-in night light
+  made: '2026-12-21'
+  used_in:
+  - pin:safer-slippers (draft 2026-12-21)
+- id: pin-key-safe
+  file: ''
+  source: tools/ai-images/out/pin-key-safe.png
+  width: 1248
+  height: 832
+  alt: Illustration of a front door at dusk with a small key safe on the wall beside it
+  made: '2026-12-21'
+  used_in:
+  - pin:key-safe (draft 2026-12-21)

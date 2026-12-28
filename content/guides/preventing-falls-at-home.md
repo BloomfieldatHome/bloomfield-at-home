@@ -5,7 +5,7 @@ category: staying-safe-at-home
 updated: 2026-11-21
 image: guide-preventing-falls
 status: published
-products: [amz-grab-rails, amz-non-slip-bath-mat, amz-night-lights, amz-key-safe]
+products: [amz-grab-rails, amz-non-slip-bath-mat, amz-night-lights, amz-grippy-slippers, amz-key-safe]
 ---
 Falls are one of the most common reasons older people end up in hospital, and many happen at home doing ordinary things. Most of the fixes are cheap and quick.
 
@@ -40,7 +40,11 @@ In England, anyone who is struggling at home can ask their council's adult socia
 
 ## Footwear and the person themselves
 
-Well-fitting slippers or shoes with a back and a grippy sole make a real difference. Ask the GP to review medicines if the person feels dizzy, and get eyesight checked regularly.
+Well-fitting slippers or shoes with a back and a grippy sole make a real difference. Backless mules, worn-smooth soles and slippers that have stretched out of shape are common causes of trips. Ask the GP to review medicines if the person feels dizzy, and get eyesight checked regularly.
+
+## If someone does fall
+
+Think now about how help would get in. A key safe by the front door lets family, carers or paramedics in if your parent cannot reach the door; choose one with a recognised security rating and tell the home insurer. A personal alarm means they can call for help without reaching a phone - see our [personal alarms guide](/guides/personal-alarms-explained/).
 
 ## If bigger changes are needed
 
