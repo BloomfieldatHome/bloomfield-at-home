@@ -150,6 +150,24 @@
   blurb: Blocks that lift a chair or bed to a height that is easier to get up from. Check the leg shape and weight limit.
   programme: Amazon
   amazon_search: chair raisers elderly
+- id: amz-bed-grab-handle
+  name: Bed grab handles
+  category: everyday-aids-and-wellbeing
+  blurb: A firm handle that slides under the mattress to hold when sitting up, standing or turning. For support only, not to stop someone falling out of bed. Check it suits the bed type and mattress depth, and that it does not move once fitted.
+  programme: Amazon
+  amazon_search: bed grab handle under mattress
+- id: amz-leg-lifter
+  name: Leg lifters
+  category: everyday-aids-and-wellbeing
+  blurb: A stiff strap with a foot loop to help lift a leg onto the bed or into the car. Check the length suits the person's height and the foot loop is rigid enough to hold its shape.
+  programme: Amazon
+  amazon_search: leg lifter strap
+- id: amz-bedside-caddy
+  name: Bedside caddies
+  category: everyday-aids-and-wellbeing
+  blurb: A pocket organiser that tucks under the mattress to keep a phone, glasses, alarm pendant and remote within reach. Check the pockets are deep enough and the flap is long enough to stay put.
+  programme: Amazon
+  amazon_search: bedside caddy organiser mattress
 - id: amz-pill-organiser
   name: Weekly pill organisers
   category: everyday-aids-and-wellbeing

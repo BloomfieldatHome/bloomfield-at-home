@@ -263,6 +263,51 @@
   used_in:
   - guide:hearing-and-sight-loss-at-home
   - shop:hearing-and-sight
+- id: guide-getting-in-out-of-bed
+  file: images/guide-getting-in-out-of-bed.webp
+  source: tools/ai-images/out/guide-getting-in-out-of-bed.png
+  width: 1200
+  height: 800
+  alt: Illustration of a calm bedroom with a bed on low raisers, a grab handle at the side of the mattress, a bedside caddy, a glowing lamp and slippers by the bed
+  made: '2026-12-28'
+  used_in:
+  - guide:getting-in-and-out-of-bed
+- id: pin-bed-aids
+  file: ''
+  source: tools/ai-images/out/pin-bed-aids.png
+  width: 1248
+  height: 832
+  alt: Illustration of the side of a bed with a grab handle under the mattress, a leg lifter strap on the duvet and slippers on a rug
+  made: '2026-12-28'
+  used_in:
+  - pin:bed-aids (draft 2026-12-28)
+- id: pin-bed-rails-check
+  file: ''
+  source: tools/ai-images/out/pin-bed-rails-check.png
+  width: 1248
+  height: 832
+  alt: Illustration of a single bed with a side rail, a tape measure across the gap and a checklist on a chair
+  made: '2026-12-28'
+  used_in:
+  - pin:bed-rails-check (draft 2026-12-28)
+- id: pin-weak-hands
+  file: ''
+  source: tools/ai-images/out/pin-weak-hands.png
+  width: 1248
+  height: 832
+  alt: Illustration of a kitchen worktop with a kettle in a tipping cradle, a jar opener on a jar, a two-handled mug and easy-grip cutlery
+  made: '2026-12-28'
+  used_in:
+  - pin:weak-hands (draft 2026-12-28)
+- id: pin-night-route
+  file: ''
+  source: tools/ai-images/out/pin-night-route.png
+  width: 1248
+  height: 832
+  alt: Illustration of a landing at night with plug-in night lights glowing low along the wall between two doors
+  made: '2026-12-28'
+  used_in:
+  - pin:night-route (draft 2026-12-28)
 - id: pin-tv-listener
   file: ''
   source: tools/ai-images/out/pin-tv-listener.png
